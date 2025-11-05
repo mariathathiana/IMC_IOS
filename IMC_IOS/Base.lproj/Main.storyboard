@@ -68,6 +68,13 @@
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uUG-T6-ZFF">
+                                        <rect key="frame" x="148" y="493" width="117" height="62"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="34"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
                                 </subviews>
                                 <color key="backgroundColor" systemColor="systemMintColor"/>
                             </view>
@@ -85,6 +92,9 @@
                         <outlet property="Heightfunction" destination="q8W-DN-wWe" id="SxG-NL-evt"/>
                         <outlet property="ResultFun" destination="jt7-Ct-L31" id="JZo-gg-lXf"/>
                         <outlet property="Weightfunc" destination="dC0-IN-eYs" id="4Ui-Q7-RbS"/>
+                        <outlet property="modificador" destination="E4f-gK-816" id="OfO-eJ-7ns"/>
+                        <outlet property="otromodificador" destination="wJa-hZ-Ach" id="PMU-6C-VS2"/>
+                        <outlet property="resulLabel" destination="uUG-T6-ZFF" id="eWb-BH-3Xi"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
